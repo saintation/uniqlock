@@ -1,8 +1,9 @@
 [package]
 name = "uniqlock"
 version = "1.0.0"
-description = "A Tauri App"
-authors = ["you"]
+description = "A modern desktop remake of the UNIQLOCK widget"
+authors = ["saintation"]
+license = "MIT"
 edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
@@ -19,13 +20,11 @@ tauri-build = { version = "2", features = [] }
 
 [dependencies]
 tauri = { version = "2", features = ["tray-icon"] }
-tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 user-idle = "0.6.0"
 reqwest = { version = "0.12", features = ["stream"] }
 zip = "2.1"
 tokio = { version = "1", features = ["rt", "macros", "fs", "io-util"] }
-futures-util = "0.3"
 tauri-plugin-single-instance = "2.4.3"
 

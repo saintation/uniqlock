@@ -9,10 +9,11 @@ A modern desktop remake of the legendary [UNIQLOCK](https://www.uniqlo.com/hk/co
 - **Background Downloads**: Downloads the 1.3GB high-quality media asset pack directly from the system tray menu.
 - **Responsive Sizing**: Select between Small, Medium, or Large sizes dynamically from the tray menu while perfectly preserving the aspect ratio and font scaling.
 - **Dynamic Colors**: Features an array of vibrant colors (including the classic UNIQLO Red) with flawlessly replicated wipe animations.
-- **Idle Mode**: The widget gracefully hides itself while you are active and smoothly fades in when your PC is idle for 5 seconds.
+- **Idle Mode**: The widget gracefully hides itself (pausing background timers and playback) while you are active and smoothly appears after your configured idle time (default: 5 seconds).
+- **Persistent Settings**: Your Volume, Size, Idle Time, and Always On preferences are automatically saved and restored across restarts.
 
 ## Tray Menu Options
-Right-click the UniQlock icon in your system tray to access the following settings:
+Left-click the UniQlock icon in your system tray to toggle the widget on or off immediately, or right-click to access the following settings (active selections are marked with a checkmark):
 - **Volume**: Adjust the playback volume (Mute, 25%, 50%, 75%, 100%).
 - **Size**: Change the widget window size (Small, Medium, Large).
 - **Idle Time**: Set how long the PC needs to be inactive before the widget appears (5 Seconds, 30 Seconds, 1 Minute, 5 Minutes).
@@ -42,8 +43,8 @@ If you want to modify the code or build it yourself:
 Special thanks and full credit to the [megajerk/uniqlock](https://github.com/megajerk/uniqlock) repository. This project was heavily inspired by their incredible work preserving the original UNIQLOCK assets and logic. Their repository provided the foundational understanding and media archive necessary to bring this legendary widget back to the modern desktop.
 
 ## License
-The source code for this remake project is released under the **MIT License**. 
-However, all media assets (videos, music, and the UNIQLOCK concept) remain the property of UNIQLO and their respective copyright holders. This is a non-commercial tribute project and is not affiliated with or endorsed by UNIQLO.
+The source code for this remake project is released under the **[MIT License](./LICENSE)**.
+However, all media assets (videos, music, fonts, and the UNIQLOCK concept) remain the property of UNIQLO and their respective copyright holders. This is a non-commercial tribute project and is not affiliated with or endorsed by UNIQLO.
 
 ---
 
@@ -58,10 +59,11 @@ Tauri와 최신 웹 기술로 다시 태어난 전설적인 바탕화면 위젯 
 - **백그라운드 미디어 다운로드**: 트레이 메뉴를 통해 1.3GB에 달하는 고화질 미디어 에셋 팩을 백그라운드에서 편리하게 다운로드할 수 있습니다.
 - **반응형 크기 조절**: 트레이 메뉴에서 Small, Medium, Large 크기를 자유롭게 변경할 수 있으며, 비율과 폰트 크기가 완벽하게 자동 조정됩니다.
 - **다이내믹 컬러 애니메이션**: 오리지널 유니클로 레드를 포함한 다채로운 색상 팔레트가 화면 전환 애니메이션과 함께 아름답게 교차됩니다.
-- **자동 숨김 모드 (Idle Mode)**: PC를 사용하는 동안에는 위젯이 방해되지 않도록 숨어있다가, 마우스나 키보드 입력이 5초 이상 없으면 자연스럽게 바탕화면에 나타납니다.
+- **자동 숨김 모드 (Idle Mode)**: PC를 사용하는 동안에는 위젯이 숨어 백그라운드 타이머와 재생을 완전히 멈추며, 설정한 대기 시간(기본 5초) 동안 입력이 없으면 바탕화면에 나타납니다.
+- **설정 자동 저장**: 볼륨, 창 크기, 대기 시간, Always On 설정이 자동으로 저장되어 앱을 재시작해도 그대로 유지됩니다.
 
 ## 트레이 메뉴 사용법
-우측 하단 시스템 트레이의 유니클락 아이콘을 우클릭하면 다음 메뉴들을 사용할 수 있습니다:
+시스템 트레이의 유니클락 아이콘을 **좌클릭**하면 위젯을 즉시 켜고 끌 수 있으며, **우클릭**하면 다음 메뉴들을 사용할 수 있습니다(현재 선택된 항목에는 체크 표시가 나타납니다):
 - **Volume (볼륨)**: 재생 음량을 조절합니다 (음소거, 25%, 50%, 75%, 100%).
 - **Size (크기)**: 위젯 창의 크기를 변경합니다 (Small, Medium, Large).
 - **Idle Time (대기 시간)**: 마우스/키보드 입력이 멈춘 후 위젯이 나타나기까지의 대기 시간을 설정합니다 (5초, 30초, 1분, 5분).
@@ -90,5 +92,5 @@ Tauri와 최신 웹 기술로 다시 태어난 전설적인 바탕화면 위젯 
 이 프로젝트는 [megajerk/uniqlock](https://github.com/megajerk/uniqlock) 저장소의 훌륭한 작업물에서 큰 영감을 받아 제작되었습니다. 오리지널 유니클락의 방대한 미디어 에셋을 보존하고 복원해주신 그들의 헌신적인 노력이 없었다면 이 프로젝트는 불가능했을 것입니다. 유니클락을 현대 데스크톱으로 다시 불러올 수 있게 큰 도움을 준 megajerk 님께 깊은 감사를 전합니다.
 
 ## 라이선스
-이 리메이크 프로젝트가 작성한 **소스 코드**는 **MIT 라이선스**를 따릅니다.
-단, 앱 내에서 다운로드되어 재생되는 모든 미디어 에셋(영상, 오디오) 및 UNIQLOCK의 원본 콘셉트에 대한 저작권은 UNIQLO 및 원저작권자에게 있습니다. 본 프로젝트는 어떠한 상업적 목적도 없는 비영리 팬 메이드(Tribute) 프로젝트이며, UNIQLO와 공식적인 관련이 없습니다.
+이 리메이크 프로젝트가 작성한 **소스 코드**는 **[MIT 라이선스](./LICENSE)**를 따릅니다.
+단, 모든 미디어 에셋(영상, 오디오, 폰트) 및 UNIQLOCK의 원본 콘셉트에 대한 저작권은 UNIQLO 및 원저작권자에게 있습니다. 본 프로젝트는 어떠한 상업적 목적도 없는 비영리 팬 메이드(Tribute) 프로젝트이며, UNIQLO와 공식적인 관련이 없습니다.

@@ -3,7 +3,15 @@ on:
   push:
     branches:
       - master
+    tags:
+      - 'v*'
   workflow_dispatch:
+    inputs:
+      publish_release:
+        description: 'Publish GitHub Release'
+        type: boolean
+        default: false
+
 permissions:
   contents: write
 
@@ -26,15 +34,23 @@ jobs:
       - name: install Rust stable
         uses: dtolnay/rust-toolchain@stable
 
-      - name: clear corrupted cargo cache
-        run: cargo clean
-        working-directory: app/src-tauri
+      - name: Rust cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: app/src-tauri
 
       - name: install app dependencies
         run: npm install
         working-directory: app
 
-      - uses: tauri-apps/tauri-action@v0
+      - name: build Tauri app (CI verification)
+        if: ${{ !(startsWith(github.ref, 'refs/tags/v') || inputs.publish_release == true) }}
+        run: npm run tauri build
+        working-directory: app
+
+      - name: build and publish release
+        if: ${{ startsWith(github.ref, 'refs/tags/v') || inputs.publish_release == true }}
+        uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:

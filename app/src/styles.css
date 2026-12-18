@@ -15,7 +15,7 @@
 body {
   font-family: var(--font-family);
   background-color: var(--bg-color); /* Transparent for Tauri */
-  color: var(--text-color);
+  color: var(--primary-color);
   overflow: hidden; /* Hide scrollbars */
   margin: 0;
   width: 100vw;
